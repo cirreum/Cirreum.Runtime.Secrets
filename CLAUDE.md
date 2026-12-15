@@ -46,4 +46,4 @@ This is a Cirreum Runtime extension that provides secrets provider configuration
 - Uses semantic versioning with automatic version extraction from git tags
 
 ### Extension Pattern
-The project extends the `Microsoft.AspNetCore.Hosting` namespace to provide seamless integration with ASP.NET Core's hosting model. This allows developers to easily add secrets management with a simple `builder.AddSecrets()` call.
+The extension methods are declared in the `Cirreum.Runtime` namespace, which an application already imports for `DomainApplication`, so `builder.AddSecrets()` needs no further `using`.
